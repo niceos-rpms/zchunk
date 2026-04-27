@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/zchunk/zchunk"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-2-Clause AND MIT"
+          }
+        }
+      ],
+      "name": "zchunk",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "zchunk"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.5.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "fdb7bbe1bb542c33fc4f25e6ef25425f119ae9f62ac2bf0117eeb41b59ece17e"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "821526a4c675208660e02d5d0d028c60e786d6da3150efd731bcf6a4590436e3"
+        }
+      ],
+      "purl": "pkg:rpm/zchunk@1.5.1-1",
+      "type": "library",
+      "version": "1.5.1-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2c187055e2206e62cef4559845e7c2ec6ec5a07ce1e0a6044e4342e0c5d7771d"
+        }
+      ],
+      "name": "1.5.1.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/zchunk/zchunk/archive/refs/tags/1.5.1.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "1.5.1.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/zchunk/zchunk"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-2-Clause AND MIT"
+          }
+        }
+      ],
+      "name": "zchunk",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "zchunk"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.5.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "fdb7bbe1bb542c33fc4f25e6ef25425f119ae9f62ac2bf0117eeb41b59ece17e"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "821526a4c675208660e02d5d0d028c60e786d6da3150efd731bcf6a4590436e3"
+        }
+      ],
+      "purl": "pkg:rpm/zchunk@1.5.1-1",
+      "type": "library",
+      "version": "1.5.1-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "1.5.1.tar.gz",
+      "gost12": "f25c572c3860308c3c4d443f175450928753b5cc58aa429bb193ae2884f1688b",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "1.5.1.tar.gz",
+      "remote_url": "https://github.com/zchunk/zchunk/archive/refs/tags/1.5.1.tar.gz",
+      "sha256": "2c187055e2206e62cef4559845e7c2ec6ec5a07ce1e0a6044e4342e0c5d7771d",
+      "size": 1513215,
+      "token": "https://github.com/zchunk/zchunk/archive/refs/tags/1.5.1.tar.gz",
+      "wanted": "1.5.1.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "zchunk",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.5.1-1",
+    "name": "zchunk",
+    "release": "1",
+    "version": "1.5.1"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "zchunk.spec",
+    "gost12": "46e3e7f0e5122047ea7b894d390318bc321a6047bd1610ce4e0b23aee431c514",
+    "preprocessed_sha256": "f049a6b62a38ba39d77c458cd98fe771019b5053eb4ede401f7bc2f0d7abc9ff",
+    "sha256": "fdb7bbe1bb542c33fc4f25e6ef25425f119ae9f62ac2bf0117eeb41b59ece17e"
+  }
+}
