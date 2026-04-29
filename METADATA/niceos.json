@@ -13,8 +13,8 @@
       "openssl-devel"
     ],
     "Requires": [
-      "zchunk = 1.5.1-1",
-      "zchunk-libs = 1.5.1-1"
+      "zchunk = 1.5.3-1",
+      "zchunk-libs = 1.5.3-1"
     ]
   },
   "generator": {
@@ -23,7 +23,7 @@
     "version": "4.0"
   },
   "identifiers": {
-    "purl_rpm": "pkg:rpm/zchunk@1.5.1-1"
+    "purl_rpm": "pkg:rpm/zchunk@1.5.3-1"
   },
   "language_ecosystems": {
     "pypi": {
@@ -33,13 +33,13 @@
     }
   },
   "last_diff_summary": {
-    "has_changes": false,
-    "sources_added": 0,
+    "has_changes": true,
+    "sources_added": 1,
     "sources_changed_same_name": 0,
-    "sources_removed": 0,
-    "spec_changed": false
+    "sources_removed": 1,
+    "spec_changed": true
   },
-  "lock_sha256": "821526a4c675208660e02d5d0d028c60e786d6da3150efd731bcf6a4590436e3",
+  "lock_sha256": "be31a652bf64a5bd3a19cb8de9007cb9aadeaa6f4a52986303cc234c43ca1972",
   "metadata_format": 2,
   "package_dir": "zchunk",
   "package_dir_policy": "spec-basename",
@@ -61,16 +61,16 @@
   "sources": {
     "items": [
       {
-        "dst_name": "1.5.1.tar.gz",
-        "gost12": "f25c572c3860308c3c4d443f175450928753b5cc58aa429bb193ae2884f1688b",
+        "dst_name": "1.5.3.tar.gz",
+        "gost12": "af232bbe93cf9bf5cca3f27ec88140e0dc2c52377efddc14a775a8ba7a332215",
         "index": 0,
         "kind": "Source",
-        "pool_path": "1.5.1.tar.gz",
-        "remote_url": "https://github.com/zchunk/zchunk/archive/refs/tags/1.5.1.tar.gz",
-        "sha256": "2c187055e2206e62cef4559845e7c2ec6ec5a07ce1e0a6044e4342e0c5d7771d",
-        "size": 1513215,
-        "token": "https://github.com/zchunk/zchunk/archive/refs/tags/1.5.1.tar.gz",
-        "wanted": "1.5.1.tar.gz"
+        "pool_path": "1.5.3.tar.gz",
+        "remote_url": "https://github.com/zchunk/zchunk/archive/refs/tags/1.5.3.tar.gz",
+        "sha256": "832381dafe192109742c141ab90a6bc0a9d7e9926a4bafbdf98f596680da2a95",
+        "size": 1513796,
+        "token": "https://github.com/zchunk/zchunk/archive/refs/tags/1.5.3.tar.gz",
+        "wanted": "1.5.3.tar.gz"
       }
     ],
     "patches_total": 0,
@@ -79,16 +79,16 @@
   },
   "spec": {
     "epoch": null,
-    "evr": "1.5.1-1",
-    "gost12": "46e3e7f0e5122047ea7b894d390318bc321a6047bd1610ce4e0b23aee431c514",
+    "evr": "1.5.3-1",
+    "gost12": "b2e0498e6b2db4dd43697520a93bcc6d994f45f3c251c78b799f95fdc1d16361",
     "license": "BSD-2-Clause AND MIT",
     "name_tag": "zchunk",
-    "preprocessed_sha256": "f049a6b62a38ba39d77c458cd98fe771019b5053eb4ede401f7bc2f0d7abc9ff",
+    "preprocessed_sha256": "e717e74536ec9d0e2ff8683173a2890484e90a8ddf1adc0fd2ce929753d74613",
     "release": "1",
-    "sha256": "fdb7bbe1bb542c33fc4f25e6ef25425f119ae9f62ac2bf0117eeb41b59ece17e",
+    "sha256": "59273dfbaff7467aad413f2012983e6d7012fa088b5d9247aca557437b144079",
     "summary": "zchunk library for creating and managing delta archives",
     "url": "https://github.com/zchunk/zchunk",
-    "version": "1.5.1"
+    "version": "1.5.3"
   },
   "upstream_hints": {
     "github": [

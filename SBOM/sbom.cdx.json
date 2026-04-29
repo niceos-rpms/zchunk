@@ -23,29 +23,29 @@
         },
         {
           "name": "niceos:evr",
-          "value": "1.5.1-1"
+          "value": "1.5.3-1"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "fdb7bbe1bb542c33fc4f25e6ef25425f119ae9f62ac2bf0117eeb41b59ece17e"
+          "value": "59273dfbaff7467aad413f2012983e6d7012fa088b5d9247aca557437b144079"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "821526a4c675208660e02d5d0d028c60e786d6da3150efd731bcf6a4590436e3"
+          "value": "be31a652bf64a5bd3a19cb8de9007cb9aadeaa6f4a52986303cc234c43ca1972"
         }
       ],
-      "purl": "pkg:rpm/zchunk@1.5.1-1",
+      "purl": "pkg:rpm/zchunk@1.5.3-1",
       "type": "library",
-      "version": "1.5.1-1"
+      "version": "1.5.3-1"
     },
     {
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "2c187055e2206e62cef4559845e7c2ec6ec5a07ce1e0a6044e4342e0c5d7771d"
+          "content": "832381dafe192109742c141ab90a6bc0a9d7e9926a4bafbdf98f596680da2a95"
         }
       ],
-      "name": "1.5.1.tar.gz",
+      "name": "1.5.3.tar.gz",
       "properties": [
         {
           "name": "niceos:source_kind",
@@ -57,11 +57,11 @@
         },
         {
           "name": "niceos:source_token",
-          "value": "https://github.com/zchunk/zchunk/archive/refs/tags/1.5.1.tar.gz"
+          "value": "https://github.com/zchunk/zchunk/archive/refs/tags/1.5.3.tar.gz"
         },
         {
           "name": "niceos:pool_path",
-          "value": "1.5.1.tar.gz"
+          "value": "1.5.3.tar.gz"
         }
       ],
       "type": "file"
@@ -90,20 +90,20 @@
         },
         {
           "name": "niceos:evr",
-          "value": "1.5.1-1"
+          "value": "1.5.3-1"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "fdb7bbe1bb542c33fc4f25e6ef25425f119ae9f62ac2bf0117eeb41b59ece17e"
+          "value": "59273dfbaff7467aad413f2012983e6d7012fa088b5d9247aca557437b144079"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "821526a4c675208660e02d5d0d028c60e786d6da3150efd731bcf6a4590436e3"
+          "value": "be31a652bf64a5bd3a19cb8de9007cb9aadeaa6f4a52986303cc234c43ca1972"
         }
       ],
-      "purl": "pkg:rpm/zchunk@1.5.1-1",
+      "purl": "pkg:rpm/zchunk@1.5.3-1",
       "type": "library",
-      "version": "1.5.1-1"
+      "version": "1.5.3-1"
     },
     "tools": [
       {
