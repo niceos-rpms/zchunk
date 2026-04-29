@@ -1,5 +1,5 @@
 Name:           zchunk
-Version:        1.5.1
+Version:        1.5.3
 Release:        1%{?dist}
 Summary:        zchunk library for creating and managing delta archives
 Summary(ru):    zchunk — библиотека для создания и управления дельта-архивами
@@ -96,5 +96,10 @@ install -m 0755 contrib/gen_xml_dictionary \
 %{_mandir}/man1/*.gz
 
 %changelog
+* Thu Apr 30 2026 NiceOS Team <support@niceos.ru> - 1.5.3-1
+- EN: - Update to version 1.5.3
+- RU: - Обновление до версии 1.5.3
+
+
 * Fri Jan 09 2026 NiceOS Team <niceos@ncsgp.ru> - 1.5.1-1
 - Initial build for NiceOS (Первая сборка для НАЙС.ОС)
